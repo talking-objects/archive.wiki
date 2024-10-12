@@ -1,1 +1,4 @@
-- [git@github.com:talking-objects/pandora.git](https://htmx.org/)
+- [htmx](https://htmx.org/)
+- Ansible
+- node.js / next.js
+- d3.js
